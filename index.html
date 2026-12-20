@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="so">
+  <head>
+    <meta charset="utf-8" />
+    <title>ZAAD Simulator</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="phone">
+        <div class="scr">
+          <div class="bar">
+            <span id="clock">15:03</span><span>5G ▮▮▮ 86%</span>
+          </div>
+          <div class="num" id="num"></div>
+          <div class="hint">Dial <b>*222#</b> and press the green button</div>
+          <div class="pad" id="pad"></div>
+          <div class="act">
+            <span style="width: 44px"></span
+            ><button class="call" id="call" aria-label="Call">✆</button
+            ><button class="del" id="del" aria-label="Delete">⌫</button>
+          </div>
+          <div class="ov" id="ov">
+            <div class="dlg">
+              <pre id="txt"></pre>
+              <input
+                id="inp"
+                autocomplete="off"
+                inputmode="numeric"
+                aria-label="Reply"
+              />
+              <div class="btns">
+                <button id="b1">Cancel</button><button id="b2">Send</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+        
+
+    <script src="script.js"></script>
+  </body>
+</html>
